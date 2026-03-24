@@ -4,5 +4,5 @@ This file tracks all major tracks for the project. Each track has its own detail
 
 ---
 
-- [ ] **Track: Install and Configure UI Templates for .NET 10**
-  *Link: [./tracks/install_ui_templates_20260319/](./tracks/install_ui_templates_20260319/)*
+- [ ] **Track: Implement UTM coordinate transformation logic**
+  *Link: [./tracks/utm_transformation_20260324/](./tracks/utm_transformation_20260324/)*
