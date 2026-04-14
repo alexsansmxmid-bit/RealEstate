@@ -1,0 +1,1 @@
+En tu rol de arquitecto de software utiliza la skill architecting-solutions para diseñar un plan de implementacion para obtener los datos de nuestra base de supabase. Para realizar la conexión ocupamos el esquema "App Framework" con Next.js, ya existe el archivo
